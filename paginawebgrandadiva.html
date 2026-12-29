@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gran Dádiva | Detalles Florales & Regalos con Alma</title>
+    <meta name="description" content="Gran Dádiva: Emprendimiento artesanal de detalles florales, rosas naturales y artificiales de lujo, cajas personalizadas y regalos que florecen en el corazón.">
+
+    <!-- Google Fonts: Playfair Display, Great Vibes & Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration with Gran Dádiva Palette & Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'rosa-rubor': '#FCE4EC',
+                        'rosa-suave': '#F8D0DE',
+                        'rosa-vino': '#8C3B56',
+                        'rosa-vino-oscuro': '#6E2B42',
+                        'dorado-champan': '#C9A24D',
+                        'dorado-claro': '#E5C97B',
+                        'blanco-marfil': '#FFF9FA',
+                        'tinta-suave': '#3A282E',
+                        'gris-calido': '#7A656C'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        script: ['"Great Vibes"', 'cursive'],
+                        sans: ['"Montserrat"', 'system-ui', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'calida': '0 10px 30px -10px rgba(140, 59, 86, 0.14)',
+                        'calida-lg': '0 20px 40px -15px rgba(140, 59, 86, 0.22)',
+                        'dorada': '0 8px 25px -8px rgba(201, 162, 77, 0.35)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom artisanal touches & subtle animations */
+        body {
+            background-color: #FFF9FA;
+            color: #3A282E;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #B38B36 0%, #DFBE6F 50%, #C9A24D 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gold-border-btn {
+            background: linear-gradient(135deg, #C9A24D 0%, #B08935 100%);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .gold-border-btn:hover {
+            background: linear-gradient(135deg, #DFBE6F 0%, #C9A24D 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px -6px rgba(201, 162, 77, 0.45);
+        }
+
+        .wine-btn {
+            background: linear-gradient(135deg, #8C3B56 0%, #6E2B42 100%);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .wine-btn:hover {
+            background: linear-gradient(135deg, #A24765 0%, #8C3B56 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 12px 26px -8px rgba(140, 59, 86, 0.4);
+        }
+
+        /* Subtle floral background texture */
+        .hero-pattern {
+            background-image: 
+                radial-gradient(circle at 12% 20%, rgba(252, 228, 236, 0.85) 0%, transparent 45%),
+                radial-gradient(circle at 88% 80%, rgba(201, 162, 77, 0.14) 0%, transparent 40%),
+                radial-gradient(circle at 50% 50%, rgba(255, 249, 250, 0.95) 0%, rgba(252, 228, 236, 0.4) 100%);
+        }
+
+        /* Card hover elevation */
+        .product-card {
+            transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 42px -15px rgba(140, 59, 86, 0.2);
+            border-color: rgba(201, 162, 77, 0.55);
+        }
+        .product-card:hover .product-img {
+            transform: scale(1.06);
+        }
+        .product-img {
+            transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        /* Subtle floating animation for decorative hero badge */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+
+        /* Custom audio player tint */
+        audio {
+            width: 100%;
+            height: 44px;
+            border-radius: 9999px;
+            outline: none;
+        }
+        audio::-webkit-media-controls-panel {
+            background-color: #FCE4EC;
+        }
+
+        /* Drawer backdrop transition */
+        .drawer-transition {
+            transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Toast notification animation */
+        @keyframes slideUpFade {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .toast-enter {
+            animation: slideUpFade 0.3s ease forwards;
+        }
+
+        /* Filter pill active state */
+        .filter-pill.active {
+            background-color: #8C3B56;
+            color: #FFF9FA;
+            border-color: #8C3B56;
+            box-shadow: 0 6px 18px -6px rgba(140, 59, 86, 0.45);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-rosa-rubor selection:text-rosa-vino">
+
+    <!-- ===================================================== -->
+    <!-- BARRA DE NAVEGACIÓN FIJA (NAVBAR)                     -->
+    <!-- ===================================================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-blanco-marfil/90 backdrop-blur-md border-b border-dorado-champan/25">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+
+               <!-- Logotipo con imagen de Gran Dádiva -->
+<a href="#inicio" class="flex items-center gap-3 group focus:outline-none" aria-label="Gran Dádiva Inicio">
+    <div class="w-20 h-20 flex-shrink-0">
+        <img
+            src="https://lh3.google.com/u/0/d/1dAZ3IP16pTun8Cp8BwhJkL552sVeA6cG=w1920-h826-iv2?auditContext=prefetch"
+            alt="Logotipo de Gran Dádiva"
+            class="w-full h-full object-contain block"
+        />
+</a>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-serif text-2xl sm:text-[26px] font-semibold tracking-wide text-rosa-vino">Gran Dádiva</span>
+                        <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.26em] text-dorado-champan font-medium mt-0.5">Detalles Florales</span>
+                    </div>
+                </a>
+
+                <!-- Menú de navegación Desktop -->
+                <nav class="hidden md:flex items-center space-x-7 lg:space-x-9">
+                    <a href="#inicio" class="text-sm font-medium text-tinta-suave hover:text-rosa-vino transition-colors">Inicio</a>
+                    <a href="#nosotros" class="text-sm font-medium text-tinta-suave hover:text-rosa-vino transition-colors">Nosotros</a>
+                    <a href="#catalogo" class="text-sm font-medium text-tinta-suave hover:text-rosa-vino transition-colors">Catálogo</a>
+                    <a href="#multimedia" class="text-sm font-medium text-tinta-suave hover:text-rosa-vino transition-colors">Multimedia</a>
+                    <a href="#contacto" class="text-sm font-medium text-tinta-suave hover:text-rosa-vino transition-colors">Contacto</a>
+                </nav>
+
+                <!-- Acciones: Carrito + Menú móvil -->
+                <div class="flex items-center gap-3">
+                    <button id="cart-toggle-btn" onclick="toggleCart()" class="relative inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-rosa-rubor hover:bg-rosa-suave text-rosa-vino border border-dorado-champan/40 transition-all duration-300 shadow-sm hover:shadow-md focus:outline-none" aria-label="Abrir carrito de compras">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                        <span class="hidden sm:inline text-xs font-semibold uppercase tracking-wider">Carrito</span>
+                        <span id="cart-count-badge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 text-xs font-bold text-blanco-marfil bg-rosa-vino rounded-full transition-transform duration-300">0</span>
+                    </button>
+
+                    <!-- Botón menú móvil -->
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2.5 rounded-full text-rosa-vino hover:bg-rosa-rubor transition-colors" aria-label="Abrir menú">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú desplegable móvil -->
+        <div id="mobile-menu" class="hidden md:hidden bg-blanco-marfil border-t border-dorado-champan/25 px-4 pt-3 pb-5 shadow-lg">
+            <div class="flex flex-col space-y-2">
+                <a href="#inicio" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-medium text-tinta-suave hover:bg-rosa-rubor hover:text-rosa-vino transition-colors">Inicio</a>
+                <a href="#nosotros" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-medium text-tinta-suave hover:bg-rosa-rubor hover:text-rosa-vino transition-colors">Nosotros</a>
+                <a href="#catalogo" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-medium text-tinta-suave hover:bg-rosa-rubor hover:text-rosa-vino transition-colors">Catálogo</a>
+                <a href="#multimedia" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-medium text-tinta-suave hover:bg-rosa-rubor hover:text-rosa-vino transition-colors">Multimedia</a>
+                <a href="#contacto" onclick="toggleMobileMenu()" class="px-4 py-2.5 rounded-xl text-sm font-medium text-tinta-suave hover:bg-rosa-rubor hover:text-rosa-vino transition-colors">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN HERO IMPACTANTE                               -->
+    <!-- ===================================================== -->
+    <section id="inicio" class="relative pt-28 pb-16 sm:pt-36 sm:pb-24 lg:pt-40 lg:pb-28 hero-pattern overflow-hidden">
+        <!-- Detalles decorativos sutiles -->
+        <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-rosa-rubor/60 blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 -left-24 w-72 h-72 rounded-full bg-dorado-champan/15 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+                <!-- Columna de texto principal -->
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blanco-marfil border border-dorado-champan/45 shadow-sm mb-6">
+                        <span class="w-2 h-2 rounded-full bg-dorado-champan"></span>
+                        <span class="text-xs font-medium tracking-[0.18em] uppercase text-rosa-vino">Hecho a mano con amor · Bogotá</span>
+                    </div>
+
+                    <p class="font-script text-3xl sm:text-4xl text-dorado-champan mb-1">Arte floral en cada pétalo</p>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-[58px] font-semibold text-rosa-vino leading-[1.12] tracking-tight mb-6">
+                        Regalos que florecen <span class="italic font-normal text-dorado-champan">en el corazón</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gris-calido leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8 font-normal">
+                        Diseñamos detalles únicos con <strong class="font-semibold text-rosa-vino">rosas naturales frescas</strong> y <strong class="font-semibold text-rosa-vino">rosas artificiales de lujo</strong>, envueltos en la delicadeza del rosa rubor y la distinción del dorado champán para celebrar tus momentos más inolvidables.
+                    </p>
+
+                    <!-- Botones CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#catalogo" class="wine-btn w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full text-blanco-marfil font-medium text-sm tracking-wide shadow-calida">
+                            <span>Explorar Catálogo</span>
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                        <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-blanco-marfil hover:bg-rosa-rubor text-rosa-vino border border-dorado-champan font-medium text-sm tracking-wide transition-all duration-300 shadow-sm">
+                            <span>Pedido Personalizado</span>
+                        </a>
+                    </div>
+
+                    <!-- Indicadores de confianza artesanales -->
+                    <div class="mt-10 pt-8 border-t border-dorado-champan/25 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-rosa-vino">+450</p>
+                            <p class="text-xs text-gris-calido mt-0.5">Entregas felices</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-rosa-vino">100%</p>
+                            <p class="text-xs text-gris-calido mt-0.5">Artesanal</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-bold text-rosa-vino">24h</p>
+                            <p class="text-xs text-gris-calido mt-0.5">Envío el mismo día</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna visual Hero -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-lg">
+                        <!-- Marco decorativo dorado trasero -->
+                        <div class="absolute -inset-3 sm:-inset-4 rounded-[2.5rem] border border-dorado-champan/45 transform rotate-2 pointer-events-none"></div>
+
+                        <!-- Imagen principal de rosas en tonos rosado y dorado -->
+                        <div class="relative rounded-[2.2rem] overflow-hidden shadow-calida-lg border-4 border-blanco-marfil bg-rosa-rubor aspect-[4/5]">
+                            <img
+                                src="https://lh3.google.com/u/0/d/1wwZcvsGQhnS9jEufDMtXO6TuDB2M1LxU=w1920-h826-iv2?auditContext=forDisplay"
+                                alt="Elegante ramo de rosas rosadas naturales de Gran Dádiva"
+                                class="w-full h-full object-cover"
+                                onerror="this.onerror=null;this.src='https://placehold.co/720x900/FCE4EC/8C3B56?text=Gran+Dadiva+Rosas';"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-rosa-vino/45 via-transparent to-transparent"></div>
+                            <div class="absolute bottom-6 left-6 right-6 text-blanco-marfil">
+                                <p class="font-script text-3xl leading-none drop-shadow">Edición Especial</p>
+                                <p class="font-serif text-lg font-medium mt-1 drop-shadow">Caja Real Pétalos de Rubor</p>
+                            </div>
+                        </div>
+
+                        <!-- Etiqueta flotante artesanal -->
+                        <div class="animate-float absolute -bottom-5 -left-4 sm:-left-8 bg-blanco-marfil/95 backdrop-blur-sm border border-dorado-champan/50 rounded-2xl p-4 shadow-calida flex items-center gap-3.5 max-w-[235px]">
+                            <div class="w-11 h-11 rounded-full bg-rosa-rubor flex items-center justify-center flex-shrink-0 text-rosa-vino">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-rosa-vino">Tarjeta Caligrafiada</p>
+                                <p class="text-[11px] text-gris-calido">Incluida en cada detalle</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN NOSOTROS: HISTORIA, MISIÓN Y VALORES          -->
+    <!-- ===================================================== -->
+    <section id="nosotros" class="py-20 sm:py-24 bg-blanco-marfil relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                <!-- Composición de imágenes artesanales -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-4 items-start">
+                    <div class="rounded-3xl overflow-hidden shadow-calida border border-rosa-rubor aspect-[3/4] mt-8">
+                        <img
+                            src="https://lh3.google.com/u/0/d/127Vcy7ZWsNXXz_SJhAY1Kt49TXZtqID2=w1920-h826-iv2?auditContext=prefetch"
+                            alt="Preparación artesanal de rosas en Gran Dádiva"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null;this.src='https://placehold.co/500x660/FCE4EC/8C3B56?text=Artesania';"
+                        >
+                    </div>
+                    <div class="rounded-3xl overflow-hidden shadow-calida border border-dorado-champan/30 aspect-[3/4]">
+                        <img
+                            src="https://lh3.google.com/u/0/d/1Pe3cX8hCO_6OStvolBdVir-DOIE-4ox9=w1920-h826-iv2?auditContext=prefetch"
+                            alt="Detalle floral rosa y dorado"
+                            class="w-full h-full object-cover"
+                            onerror="this.onerror=null;this.src='https://placehold.co/500x660/F8D0DE/8C3B56?text=Rosas+Finas';"
+                        >
+                    </div>
+                </div>
+
+                <!-- Historia y propósito -->
+                <div class="lg:col-span-7">
+                    <span class="font-script text-3xl text-dorado-champan">Nuestra historia</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-rosa-vino mt-1 mb-5">
+                        Nacimos para convertir gestos sencillos en recuerdos eternos
+                    </h2>
+                    <p class="text-gris-calido leading-relaxed mb-4">
+                        <strong class="text-rosa-vino font-semibold">Gran Dádiva</strong> nació en una pequeña mesa de trabajo rodeada de pétalos, cintas de raso y mucho cariño. Creemos que regalar flores no es solo un obsequio material: es una forma cálida y sincera de decir <em>"estoy aquí"</em>, <em>"te aprecio"</em> o <em>"celebro tu vida"</em>.
+                    </p>
+                    <p class="text-gris-calido leading-relaxed mb-8">
+                        Por eso cuidamos cada detalle a mano: desde la selección rigurosa de nuestras <strong>rosas naturales de exportación</strong> hasta el acabado aterciopelado de nuestras <strong>rosas artificiales eternas</strong>, siempre armonizadas con nuestra paleta de rosas suaves y acentos dorados.
+                    </p>
+
+                    <!-- Misión y Visión en tarjetas delicadas -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-8">
+                        <div class="p-6 rounded-2xl bg-rosa-rubor/45 border border-dorado-champan/30">
+                            <h3 class="font-serif text-lg font-semibold text-rosa-vino mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-dorado-champan"></span>
+                                Nuestra Misión
+                            </h3>
+                            <p class="text-sm text-gris-calido leading-relaxed">
+                                Crear detalles florales personalizados con calidad artesanal que transmitan emociones genuinas y perduren en la memoria de quien los recibe.
+                            </p>
+                        </div>
+                        <div class="p-6 rounded-2xl bg-rosa-rubor/45 border border-dorado-champan/30">
+                            <h3 class="font-serif text-lg font-semibold text-rosa-vino mb-2 flex items-center gap-2">
+                                <span class="w-2 h-2 rounded-full bg-dorado-champan"></span>
+                                Nuestros Valores
+                            </h3>
+                            <p class="text-sm text-gris-calido leading-relaxed">
+                                Dedicación humana, frescura garantizada, puntualidad en cada entrega, diseño refinado y cercanía total con nuestros clientes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Sello de firma -->
+                    <div class="flex items-center gap-4 pt-2">
+                        <div class="h-[1px] w-12 bg-dorado-champan"></div>
+                        <span class="font-script text-2xl text-rosa-vino">Con amor, el equipo de Gran Dádiva</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN CATÁLOGO INTERACTIVO CON FILTROS              -->
+    <!-- ===================================================== -->
+    <section id="catalogo" class="py-20 sm:py-24 bg-rosa-rubor/35 border-y border-dorado-champan/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Encabezado de sección -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="font-script text-3xl text-dorado-champan">Colección Artesanal</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-[42px] font-semibold text-rosa-vino mt-1 mb-4">
+                    Nuestro Catálogo de Detalles
+                </h2>
+                <p class="text-sm sm:text-base text-gris-calido leading-relaxed">
+                    Elige entre la frescura viva de las rosas naturales, la belleza duradera de las rosas artificiales de seda o nuestras exclusivas cajas de lujo.
+                </p>
+            </div>
+
+            <!-- Filtros interactivos en tiempo real -->
+            <div class="flex flex-wrap items-center justify-center gap-3 mb-12" role="tablist" aria-label="Filtrar productos por categoría">
+                <button data-filter="todos" class="filter-pill active px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium border border-dorado-champan/50 bg-blanco-marfil text-rosa-vino transition-all duration-300 hover:border-rosa-vino">
+                    Todos los detalles
+                </button>
+                <button data-filter="naturales" class="filter-pill px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium border border-dorado-champan/50 bg-blanco-marfil text-rosa-vino transition-all duration-300 hover:border-rosa-vino">
+                    Rosas Naturales
+                </button>
+                <button data-filter="artificiales" class="filter-pill px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium border border-dorado-champan/50 bg-blanco-marfil text-rosa-vino transition-all duration-300 hover:border-rosa-vino">
+                    Rosas Artificiales
+                </button>
+                <button data-filter="luxury" class="filter-pill px-6 py-2.5 rounded-full text-xs sm:text-sm font-medium border border-dorado-champan/50 bg-blanco-marfil text-rosa-vino transition-all duration-300 hover:border-rosa-vino">
+                    Cajas y Detalles Luxury
+                </button>
+            </div>
+
+            <!-- Grid de Productos (renderizado dinámicamente por JS) -->
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7 lg:gap-8">
+                <!-- Los productos se inyectan con JavaScript -->
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN MULTIMEDIA (REQUISITO ACA INFORMÁTICA)        -->
+    <!-- ===================================================== -->
+    <section id="multimedia" class="py-20 sm:py-24 bg-blanco-marfil">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="font-script text-3xl text-dorado-champan">Experiencia Sensorial</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-rosa-vino mt-1 mb-4">
+                    Video & Canción Oficial
+                </h2>
+                <p class="text-sm sm:text-base text-gris-calido leading-relaxed">
+                    Sumérgete en el universo de Gran Dádiva con nuestros recursos audiovisuales producidos especialmente para esta marca
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+                <!-- Reproductor de Video Promocional -->
+                <div class="lg:col-span-7 bg-rosa-rubor/30 border border-dorado-champan/35 rounded-3xl p-6 sm:p-8 shadow-calida flex flex-col">
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-dorado-champan">Spot Oficial · HD</span>
+                            <h3 class="font-serif text-2xl font-semibold text-rosa-vino">La Magia de Regalar una Dádiva</h3>
+                        </div>
+                        <span class="hidden sm:inline-flex px-3 py-1 rounded-full bg-blanco-marfil text-[11px] font-medium text-rosa-vino border border-dorado-champan/40">Video .MP4</span>
+                    </div>
+
+                    <!-- Contenedor de video estilizado (listo para enlazar archivo local) -->
+                    <div class="relative rounded-2xl overflow-hidden bg-rosa-vino-oscuro aspect-video shadow-md border border-dorado-champan/40 flex-grow">
+    <iframe
+        src="https://drive.google.com/file/d/1cqHrKvfJnMDVj03Faaf8-BUAzV9J4LFC/preview"
+        class="w-full h-full border-0"
+        allow="autoplay; fullscreen; encrypted-media"
+        allowfullscreen
+        title="La Magia de Regalar una Dádiva"
+    ></iframe>
+</div>
+                    <p class="text-xs text-gris-calido mt-4 italic">
+
+                    </p>
+                </div>
+
+                <!-- Reproductor de Audio / Canción Oficial de Marca -->
+                <div class="lg:col-span-5 bg-gradient-to-br from-rosa-rubor/60 via-blanco-marfil to-rosa-rubor/40 border border-dorado-champan/45 rounded-3xl p-6 sm:p-8 shadow-calida flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-dorado-champan">Identidad Sonora</span>
+                            <span class="px-3 py-1 rounded-full bg-blanco-marfil text-[11px] font-medium text-rosa-vino border border-dorado-champan/40">Audio .MP3</span>
+                        </div>
+
+                        <!-- Portada tipo vinilo / disco elegante -->
+                        <div class="flex flex-col items-center text-center mb-6">
+                            <div class="relative w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-rosa-vino shadow-calida-lg border-4 border-dorado-champan/70 flex items-center justify-center mb-5">
+                                <div class="w-14 h-14 rounded-full bg-blanco-marfil flex items-center justify-center border border-dorado-champan">
+                                    <svg class="w-7 h-7 text-rosa-vino" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <h3 class="font-serif text-2xl font-semibold text-rosa-vino">“Canción Gran Dádiva”</h3>
+                            <p class="font-script text-2xl text-dorado-champan mt-0.5">Melodía Oficial de Marca</p>
+                            <p class="text-xs text-gris-calido mt-2 max-w-xs">
+                                Pista musical cálida y romántica inspirada en el arte de obsequiar rosas y sonrisas.
+                            </p>
+                        </div>
+                    </div>
+
+<!-- Reproductor embebido de Google Drive -->
+    <div class="bg-blanco-marfil/90 p-3 rounded-2xl border border-dorado-champan/35 shadow-sm">
+        <iframe
+            src="https://drive.google.com/file/d/1zb4FmxiYy62beGhqa1uQ1gV6z1XY2sle/preview"
+            class="w-full h-20 rounded-xl border-0"
+            allow="autoplay"
+            title="Canción Oficial Gran Dádiva"
+        ></iframe>
+        <p class="text-[11px] text-gris-calido mt-2 text-center">
+           
+        </p>
+    </div>
+</div>    </section>
+
+    <!-- ===================================================== -->
+    <!-- SECCIÓN CONTACTO Y PEDIDOS PERSONALIZADOS             -->
+    <!-- ===================================================== -->
+    <section id="contacto" class="py-20 sm:py-24 bg-rosa-rubor/35 border-t border-dorado-champan/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+                <!-- Información de contacto y enlaces del proyecto ACA -->
+                <div class="lg:col-span-5">
+                    <span class="font-script text-3xl text-dorado-champan">Hablemos de tu detalle</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-rosa-vino mt-1 mb-5">
+                        Pedidos Personalizados
+                    </h2>
+                    <p class="text-gris-calido leading-relaxed mb-8">
+                        ¿Tienes una fecha especial, un color favorito o una idea única en mente? Escríbenos y diseñaremos una propuesta exclusiva para ti con la calidez que nos caracteriza.
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-blanco-marfil border border-dorado-champan/25 shadow-sm">
+                            <div class="w-10 h-10 rounded-full bg-rosa-rubor flex items-center justify-center text-rosa-vino flex-shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-rosa-vino">WhatsApp Pedidos</p>
+                                <p class="text-sm text-gris-calido">+57 322 342 1280 · Lun a Sáb 8:00 a.m. - 7:00 p.m.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-blanco-marfil border border-dorado-champan/25 shadow-sm">
+                            <div class="w-10 h-10 rounded-full bg-rosa-rubor flex items-center justify-center text-rosa-vino flex-shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm font-semibold text-rosa-vino">Ubicación & Envíos</p>
+                                <p class="text-sm text-gris-calido">Bogotá, Colombia · Cobertura en toda la ciudad</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enlace colaborativo Google Drive (para ACA) -->
+                    <div class="p-5 rounded-2xl bg-blanco-marfil border border-dashed border-dorado-champan">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-dorado-champan mb-1">Carpeta Colaborativa · ACA</p>
+                        <p class="text-xs text-gris-calido mb-3">Espacio en Google Drive con evidencias, mapa del sitio, wireframe y recursos multimedia.</p>
+                        <a href="https://drive.google.com/drive/folders/112KA6sJ6W52DhfJcwsINGm1NlXg0GkwL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold text-rosa-vino hover:text-dorado-champan transition-colors">
+                            <span>https://drive.google.com/drive/folders/112KA6sJ6W52DhfJcwsINGm1NlXg0GkwL</span>
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Formulario validado -->
+                <div class="lg:col-span-7 bg-blanco-marfil rounded-3xl p-7 sm:p-10 shadow-calida border border-dorado-champan/35">
+                    <h3 class="font-serif text-2xl font-semibold text-rosa-vino mb-6">Diseñemos tu regalo ideal</h3>
+
+                    <form id="custom-order-form" class="space-y-5" novalidate>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="nombre" class="block text-xs font-semibold uppercase tracking-wider text-rosa-vino mb-2">Tu nombre completo *</label>
+                                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Valentina Gómez" class="w-full px-4 py-3 rounded-xl bg-rosa-rubor/25 border border-dorado-champan/35 text-sm text-tinta-suave focus:outline-none focus:border-rosa-vino focus:ring-2 focus:ring-rosa-rubor transition-all">
+                            </div>
+                            <div>
+                                <label for="tipoDetalle" class="block text-xs font-semibold uppercase tracking-wider text-rosa-vino mb-2">Tipo de detalle *</label>
+                                <select id="tipoDetalle" name="tipoDetalle" required class="w-full px-4 py-3 rounded-xl bg-rosa-rubor/25 border border-dorado-champan/35 text-sm text-tinta-suave focus:outline-none focus:border-rosa-vino focus:ring-2 focus:ring-rosa-rubor transition-all">
+                                    <option value="">Selecciona una opción...</option>
+                                    <option value="Rosas Naturales">Ramo de Rosas Naturales</option>
+                                    <option value="Rosas Artificiales">Arreglo de Rosas Artificiales Eternas</option>
+                                    <option value="Caja Luxury">Caja de Lujo Personalizada</option>
+                                    <option value="Evento Especial">Decoración / Detalles para Evento</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="fechaEntrega" class="block text-xs font-semibold uppercase tracking-wider text-rosa-vino mb-2">Fecha deseada de entrega *</label>
+                            <input type="date" id="fechaEntrega" name="fechaEntrega" required class="w-full px-4 py-3 rounded-xl bg-rosa-rubor/25 border border-dorado-champan/35 text-sm text-tinta-suave focus:outline-none focus:border-rosa-vino focus:ring-2 focus:ring-rosa-rubor transition-all">
+                        </div>
+
+                        <div>
+                            <label for="dedicatoria" class="block text-xs font-semibold uppercase tracking-wider text-rosa-vino mb-2">Mensaje de dedicatoria *</label>
+                            <textarea id="dedicatoria" name="dedicatoria" rows="4" required placeholder="Escribe aquí el mensaje que irá en la tarjeta caligrafiada..." class="w-full px-4 py-3 rounded-xl bg-rosa-rubor/25 border border-dorado-champan/35 text-sm text-tinta-suave focus:outline-none focus:border-rosa-vino focus:ring-2 focus:ring-rosa-rubor transition-all resize-none"></textarea>
+                        </div>
+
+                        <div id="form-feedback" class="hidden p-4 rounded-xl text-sm font-medium"></div>
+
+                        <button type="submit" class="wine-btn w-full py-4 rounded-full text-blanco-marfil text-sm font-semibold tracking-wide shadow-calida">
+                            Enviar Solicitud Personalizada
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- PIE DE PÁGINA (FOOTER) EN ROSA VINO Y BORDE DORADO    -->
+    <!-- ===================================================== -->
+    <footer class="bg-rosa-vino text-blanco-marfil border-t-4 border-dorado-champan">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-blanco-marfil/15">
+                <!-- Columna 1: Marca con Logo -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden border-2 border-dorado-claro bg-blanco-marfil flex-shrink-0">
+                            <img src="Logo Gran Dádiva Con Número.jpeg" alt="Logo Gran Dádiva" class="w-full h-full object-cover" onerror="this.onerror=null;this.src='https://placehold.co/200x200/FCE4EC/8C3B56?text=GD';">
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-blanco-marfil leading-none">Gran Dádiva</p>
+                            <p class="font-script text-xl text-dorado-claro">Detalles que hablan por ti</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-rosa-rubor/85 leading-relaxed max-w-xs">
+                        Emprendimiento artesanal dedicado a la creación de detalles florales con rosas naturales, eternas y cajas luxury.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces rápidos -->
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-dorado-claro mb-4">Navegación</h4>
+                    <ul class="space-y-2.5 text-sm text-rosa-rubor/90">
+                        <li><a href="#inicio" class="hover:text-dorado-claro transition-colors">Inicio</a></li>
+                        <li><a href="#nosotros" class="hover:text-dorado-claro transition-colors">Nuestra Historia</a></li>
+                        <li><a href="#catalogo" class="hover:text-dorado-claro transition-colors">Catálogo de Detalles</a></li>
+                        <li><a href="#multimedia" class="hover:text-dorado-claro transition-colors">Videos & Canción Oficial</a></li>
+                        <li><a href="#contacto" class="hover:text-dorado-claro transition-colors">Pedidos Personalizados</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: WhatsApp -->
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-dorado-claro mb-4">Contáctanos</h4>
+                    <p class="text-sm text-rosa-rubor/85 mb-4">Haz tu pedido directamente por WhatsApp y personaliza tu mensaje.</p>
+                    <a href="https://wa.me/573223421280" target="_blank" rel="noopener noreferrer" class="gold-border-btn inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-blanco-marfil text-xs font-semibold tracking-wide shadow-dorada">
+                        <span>WhatsApp: 3223421280</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-rosa-rubor/80">
+                <p>&copy; 2026 Gran Dádiva · Detalles que hablan por ti. Todos los derechos reservados.</p>
+                <p>Proyecto ACA Informática y Convergencia Tecnológica</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ===================================================== -->
+    <!-- CARRITO DE COMPRAS LATERAL (DRAWER)                   -->
+    <!-- ===================================================== -->
+    <div id="cart-backdrop" onclick="toggleCart()" class="fixed inset-0 bg-tinta-suave/50 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+
+    <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-blanco-marfil shadow-2xl z-50 transform translate-x-full drawer-transition flex flex-col border-l border-dorado-champan/40">
+        <!-- Cabecera carrito -->
+        <div class="px-6 py-5 border-b border-dorado-champan/30 flex items-center justify-between bg-rosa-rubor/45">
+            <div>
+                <h3 class="font-serif text-xl font-semibold text-rosa-vino">Tu Carrito</h3>
+                <p class="text-xs text-gris-calido">Detalles listos para florecer</p>
+            </div>
+            <button onclick="toggleCart()" class="p-2 rounded-full text-rosa-vino hover:bg-rosa-rubor transition-colors" aria-label="Cerrar carrito">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Lista de productos en el carrito -->
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <!-- Dinámico con JS -->
+        </div>
+
+        <!-- Pie del carrito -->
+        <div class="p-6 border-t border-dorado-champan/30 bg-rosa-rubor/25 space-y-4">
+            <div class="flex items-center justify-between">
+                <span class="text-sm font-medium text-gris-calido">Subtotal estimado</span>
+                <span id="cart-subtotal" class="font-serif text-2xl font-bold text-rosa-vino">$0 COP</span>
+            </div>
+            <button onclick="sendOrderToWhatsApp()" class="wine-btn w-full py-3.5 rounded-full text-blanco-marfil text-sm font-semibold flex items-center justify-center gap-2 shadow-calida">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                </svg>
+                <span>Pedir por WhatsApp</span>
+            </button>
+            <button onclick="clearCart()" class="w-full text-xs text-gris-calido hover:text-rosa-vino underline transition-colors">
+                Vaciar carrito
+            </button>
+        </div>
+    </aside>
+
+    <!-- Contenedor para notificaciones Toast (sin usar alert) -->
+    <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 pointer-events-none"></div>
+
+    <!-- ===================================================== -->
+    <!-- LÓGICA JAVASCRIPT (CATÁLOGO, FILTROS, CARRITO, FORM)  -->
+    <!-- ===================================================== -->
+    <script>
+        // --- 1. Base de datos de productos de Gran Dádiva ---
+        const products = [
+            {
+                id: 1,
+                name: 'RRamo Girasoles y Rosas Rojas',
+                category: 'naturales',
+                categoryLabel: 'Rosas Naturales',
+                price: 70000,
+                description: 'Combinación vibrante de girasoles frescos y rosas rojas naturales en envoltura crema con borde dorado y tarjeta personalizada.',
+                image: 'https://lh3.google.com/u/0/d/1rL-9UhFck6xLPNvF_9s59OU7nQNAyhbO=w1920-h826-iv2?auditContext=forDisplay'
+            },
+            {
+                id: 2,
+                name: 'Corazón de Rosas Eternas y Baileys',
+                category: 'artificiales',
+                categoryLabel: 'Rosas Artificiales',
+                price: 160000,
+                description: 'Caja corazón con rosas eternas en cinta satinada roja y rosa, acompañada de crema Baileys y chocolates Ferrero Rocher.',
+                image: 'https://lh3.google.com/u/0/d/178WMoT6jMwlSn4l2M_gSK-DZlcnq3iUH=w1920-h826-iv2?auditContext=prefetch'
+            },
+            {
+                id: 3,
+                name: 'Caja Cumpleaños Girasoles, Rosas y Ferrero',
+                category: 'luxury',
+                categoryLabel: 'Cajas Luxury',
+                price: 185000,
+                description: 'Elegante caja negra con rosas rojas y coral, girasoles radiantes, bombones Ferrero Rocher y tarjeta especial de cumpleaños.',
+                image: 'https://lh3.google.com/u/0/d/1dNEnSjn7dGLf_vwxf42FZ5ep_aOG-gF3=w1920-h826-iv3?auditContext=prefetch'
+            },
+            {
+                id: 4,
+                name: 'Bouquet Primavera Silvestre',
+                category: 'naturales',
+                categoryLabel: 'Rosas Naturales',
+                price: 160000,
+                description: 'Imponente ramo floral con girasoles, rosas rosadas y blancas, astromelias, cinta personalizada y tarjeta dedicatoria.',
+                image: 'https://lh3.google.com/u/0/d/1SE_EH-9bxA4dxZDnQoAJkGE-YU2XhfYn=w1920-h826-iv2?auditContext=prefetch'
+            },
+            {
+                id: 5,
+                name: 'Corazón de Rosas Rojas y Ferrero Rocher',
+                category: 'artificiales',
+                categoryLabel: 'Rosas Artificiales',
+                price: 175000,
+                description: 'Rosas artificiales hiperrealistas con textura aterciopelada en base cerámica dorada. Belleza que perdura años.',
+                image: 'https://lh3.google.com/u/0/d/1v-MsDdyReS2LlcthY2b-UDfK9Qg53HJH=w1920-h826-iv2?auditContext=prefetch'
+            },
+            {
+                id: 6,
+                name: 'Sombrerera Elegante Lirios y Rosas',
+                category: 'naturales',
+                categoryLabel: 'Rosas Naturales',
+                price: 120000,
+                description: 'Base cilíndrica blanca con moño rojo satinado, lirios blancos aromáticos, rosas rojas y rosadas con follaje fino.',
+                image: 'https://lh3.google.com/u/0/d/1wGv3k9Rl6_sQmL9Ko8Dw7DYYNMRj2nqs=w1920-h826-iv2?auditContext=prefetch'
+            }
+        ];
+
+        // --- 2. Estado del carrito ---
+        let cart = [];
+
+        // Formateador de moneda colombiana (COP)
+        const formatCOP = (value) => {
+            return '$' + value.toLocaleString('es-CO') + ' COP';
+        };
+
+        // --- 3. Renderizado del catálogo ---
+        function renderProducts(filter = 'todos') {
+            const grid = document.getElementById('products-grid');
+            const filtered = filter === 'todos'
+                ? products
+                : products.filter(p => p.category === filter);
+
+            grid.innerHTML = filtered.map(product => `
+                <article class="product-card bg-blanco-marfil rounded-3xl overflow-hidden border border-dorado-champan/25 shadow-calida flex flex-col">
+                    <div class="relative overflow-hidden aspect-[4/3] bg-rosa-rubor">
+                        <img
+                            src="${product.image}"
+                            alt="${product.name}"
+                            class="product-img w-full h-full object-cover"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/FCE4EC/8C3B56?text=Gran+Dadiva';"
+                        >
+                        <span class="absolute top-4 left-4 px-3 py-1 rounded-full bg-blanco-marfil/95 backdrop-blur-sm text-[11px] font-semibold uppercase tracking-wider text-rosa-vino border border-dorado-champan/40 shadow-sm">
+                            ${product.categoryLabel}
+                        </span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-1">
+                        <h3 class="font-serif text-xl font-semibold text-rosa-vino mb-2">${product.name}</h3>
+                        <p class="text-sm text-gris-calido leading-relaxed mb-5 flex-1">${product.description}</p>
+                        <div class="flex items-center justify-between gap-3 pt-4 border-t border-rosa-rubor">
+                            <span class="font-serif text-lg font-bold text-dorado-champan">${formatCOP(product.price)}</span>
+                            <button onclick="addToCart(${product.id})" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-rosa-vino hover:bg-rosa-vino-oscuro text-blanco-marfil text-xs font-semibold tracking-wide transition-all duration-300 shadow-sm hover:shadow-md">
+                                <span>+ Agregar al carrito</span>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        // --- 4. Filtros en tiempo real ---
+        document.querySelectorAll('.filter-pill').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-pill').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderProducts(btn.dataset.filter);
+            });
+        });
+
+        // --- 5. Funciones del carrito ---
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            const backdrop = document.getElementById('cart-backdrop');
+            const isClosed = drawer.classList.contains('translate-x-full');
+
+            if (isClosed) {
+                drawer.classList.remove('translate-x-full');
+                backdrop.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            } else {
+                drawer.classList.add('translate-x-full');
+                backdrop.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (!product) return;
+
+            const existing = cart.find(item => item.id === productId);
+            if (existing) {
+                existing.qty += 1;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+
+            updateCartUI();
+            showToast(`"${product.name}" se agregó a tu carrito`);
+
+            // Efecto de pulso en el contador
+            const badge = document.getElementById('cart-count-badge');
+            badge.classList.add('scale-125');
+            setTimeout(() => badge.classList.remove('scale-125'), 250);
+        }
+
+        function changeQty(productId, delta) {
+            const item = cart.find(i => i.id === productId);
+            if (!item) return;
+
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== productId);
+            }
+            updateCartUI();
+        }
+
+        function removeItem(productId) {
+            cart = cart.filter(i => i.id !== productId);
+            updateCartUI();
+        }
+
+        function clearCart() {
+            if (cart.length === 0) return;
+            cart = [];
+            updateCartUI();
+            showToast('El carrito ha sido vaciado');
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items-container');
+            const badge = document.getElementById('cart-count-badge');
+            const subtotalEl = document.getElementById('cart-subtotal');
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+            badge.textContent = totalItems;
+            subtotalEl.textContent = formatCOP(subtotal);
+
+            if (cart.length === 0) {
+                container.innerHTML = `
+                    <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+                        <div class="w-16 h-16 rounded-full bg-rosa-rubor flex items-center justify-center text-rosa-vino mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                            </svg>
+                        </div>
+                        <p class="font-serif text-lg font-semibold text-rosa-vino mb-1">Tu carrito está vacío</p>
+                        <p class="text-xs text-gris-calido max-w-[210px]">Explora nuestro catálogo y agrega los detalles que más te enamoren.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            container.innerHTML = cart.map(item => `
+                <div class="flex gap-3.5 p-3.5 rounded-2xl bg-blanco-marfil border border-dorado-champan/25 shadow-sm">
+                    <img src="${item.image}" alt="${item.name}" class="w-20 h-20 rounded-xl object-cover flex-shrink-0 bg-rosa-rubor">
+                    <div class="flex-1 min-w-0 flex flex-col justify-between">
+                        <div class="flex items-start justify-between gap-2">
+                            <h4 class="font-serif text-sm font-semibold text-rosa-vino leading-snug truncate">${item.name}</h4>
+                            <button onclick="removeItem(${item.id})" class="text-gris-calido hover:text-rosa-vino transition-colors" aria-label="Eliminar">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <p class="text-xs font-semibold text-dorado-champan">${formatCOP(item.price)}</p>
+                        <div class="flex items-center gap-2 mt-1">
+                            <button onclick="changeQty(${item.id}, -1)" class="w-6 h-6 rounded-full bg-rosa-rubor text-rosa-vino font-bold text-xs flex items-center justify-center hover:bg-rosa-suave">−</button>
+                            <span class="text-xs font-semibold text-tinta-suave w-5 text-center">${item.qty}</span>
+                            <button onclick="changeQty(${item.id}, 1)" class="w-6 h-6 rounded-full bg-rosa-rubor text-rosa-vino font-bold text-xs flex items-center justify-center hover:bg-rosa-suave">+</button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Enviar pedido formateado a WhatsApp
+        function sendOrderToWhatsApp() {
+            if (cart.length === 0) {
+                showToast('Agrega al menos un detalle antes de pedir', true);
+                return;
+            }
+            const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+            let message = '¡Hola *Gran Dádiva*! 🌹 Me gustaría realizar el siguiente pedido:\n\n';
+            cart.forEach(item => {
+                message += `• ${item.qty}x ${item.name} (${formatCOP(item.price * item.qty)})\n`;
+            });
+            message += `\n*Total estimado:* ${formatCOP(subtotal)}\n\nQuedo atento(a) para coordinar la entrega y dedicatoria.`;
+
+            const phone = '573223421280'; //
+            const url = `https://wa.me/${573223421280}?text=${encodeURIComponent(message)}`;
+            window.open(url, '_blank');
+        }
+
+        // --- 6. Menú móvil ---
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const openIcon = document.getElementById('menu-icon-open');
+            const closeIcon = document.getElementById('menu-icon-close');
+            menu.classList.toggle('hidden');
+            openIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        }
+
+        // --- 7. Validación del formulario de pedidos personalizados ---
+        document.getElementById('custom-order-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nombre = document.getElementById('nombre').value.trim();
+            const tipo = document.getElementById('tipoDetalle').value;
+            const fecha = document.getElementById('fechaEntrega').value;
+            const dedicatoria = document.getElementById('dedicatoria').value.trim();
+            const feedback = document.getElementById('form-feedback');
+
+            if (!nombre || !tipo || !fecha || !dedicatoria) {
+                feedback.className = 'p-4 rounded-xl text-sm font-medium bg-rosa-rubor text-rosa-vino border border-rosa-vino/30';
+                feedback.textContent = 'Por favor completa todos los campos obligatorios para diseñar tu detalle.';
+                return;
+            }
+
+            feedback.className = 'p-4 rounded-xl text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
+            feedback.textContent = `¡Gracias, ${nombre}! Hemos recibido tu solicitud para "${tipo}" con entrega el ${fecha}. Muy pronto te contactaremos con cariño.`;
+            this.reset();
+            showToast('¡Solicitud personalizada enviada con éxito!');
+        });
+
+        // --- 8. Notificación Toast elegante ---
+        function showToast(message, isWarning = false) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = `toast-enter px-5 py-3 rounded-full shadow-calida-lg text-xs sm:text-sm font-medium flex items-center gap-2 border ${
+                isWarning
+                    ? 'bg-blanco-marfil text-rosa-vino border-rosa-vino/40'
+                    : 'bg-rosa-vino text-blanco-marfil border-dorado-champan/60'
+            }`;
+            toast.innerHTML = `<span>${isWarning ? '✦' : '🌹'}</span><span>${message}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transform = 'translateY(10px)';
+                toast.style.transition = 'all 0.3s ease';
+                setTimeout(() => toast.remove(), 300);
+            }, 2800);
+        }
+
+        // Inicialización al cargar la página
+        window.addEventListener('DOMContentLoaded', () => {
+            renderProducts('todos');
+            updateCartUI();
+        });
+    </script>
+</body>
+</html>
